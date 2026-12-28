@@ -22,7 +22,7 @@ who want to learn and share skills.
 ![Registration Page](screenshorts/register.png)
 
 ### 📋 Navigation Menu
-![Menu](screenshorts/menu.png)
+![Navigation Menu](screenshorts/menu.png)
 
 ### ⚙️ How It Works
 ![How It Works](screenshorts/howItWorks.png)
@@ -40,7 +40,7 @@ who want to learn and share skills.
 ![Reviews](screenshorts/reviews.png)
 
 ### 👨‍💻 Our Team
-![Team](screenshorts/team.png)
+![Our Team](screenshorts/team.png)
 
 ### 📞 Contact Us
 ![Contact Us](screenshorts/contactUS.png)
