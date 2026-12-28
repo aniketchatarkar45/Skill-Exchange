@@ -43,7 +43,7 @@ who want to learn and share skills.
 ![Our Team](screenshorts/team.png)
 
 ### 📞 Contact Us
-![Contact Us](screenshorts/contactUS.png)
+![Contact Us](screenshorts/contactUS.png).
 
 ---
 
